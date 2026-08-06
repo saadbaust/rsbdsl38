@@ -1,0 +1,12 @@
+{
+  "dataset": "bdsl38",
+  "n_images": 12581,
+  "n_classes": 38,
+  "accuracy": 0.76249900643828,
+  "macro_precision": 0.7705900444881861,
+  "macro_recall": 0.7620468491288519,
+  "macro_f1": 0.7599118805807871,
+  "weighted_precision": 0.7709761476652678,
+  "weighted_recall": 0.76249900643828,
+  "weighted_f1": 0.7602992936757683
+}

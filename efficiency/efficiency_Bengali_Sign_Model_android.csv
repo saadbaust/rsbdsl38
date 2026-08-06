@@ -1,0 +1,2 @@
+device_model,chipset,ram_GB,delegate,num_threads,model_file,model_size_MB,init_ms,first_inference_us,warmup_avg_us,inference_avg_us,inference_avg_ms,inference_std_us,inference_min_us,inference_max_us,inference_p5_us,inference_median_us,inference_p95_us,num_runs,nodes_delegated,nodes_total,memory_init_MB,memory_overall_MB
+Android phone,Snapdragon 7+ Gen 3,12,XNNPACK,4,Bengali_Sign_Model_int8_full.tflite,0.48108,13.769,35962,4429.71,3982.2,3.9822,88,3847,4417,3903,3962,4164,249,241,315,9.89062,15.4922

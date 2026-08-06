@@ -1,0 +1,29 @@
+{
+  "Grad-CAM": {
+    "n_images": 200,
+    "degenerate_maps": 0,
+    "avg_drop_pct": 53.70667371095941,
+    "avg_drop_std": 47.88656021410817,
+    "increase_pct": 7.5,
+    "deletion_auc": 0.0808092090394348,
+    "deletion_auc_std": 0.13480798835886326,
+    "insertion_auc": 0.8884708856604994,
+    "insertion_auc_std": 0.14384504133648093
+  },
+  "Grad-CAM++": {
+    "n_images": 200,
+    "degenerate_maps": 4,
+    "avg_drop_pct": 97.39635839487926,
+    "avg_drop_std": 13.895895637389039,
+    "increase_pct": 0.5,
+    "deletion_auc": 0.11024917122442275,
+    "deletion_auc_std": 0.18522098463808248,
+    "insertion_auc": 0.7742651281040162,
+    "insertion_auc_std": 0.2652255160054748
+  },
+  "Random CAM (control)": {
+    "n_images": 50,
+    "deletion_auc": 0.21054389372467994,
+    "insertion_auc": 0.6047109287977218
+  }
+}

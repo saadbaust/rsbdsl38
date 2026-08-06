@@ -1,0 +1,26 @@
+# Python dependencies for RSBdSL38
+#
+# Replace the ==X.Y.Z placeholders with the versions you actually used.
+# Fastest way to get them: run `pip freeze` in your Kaggle/training environment,
+# or in a notebook run e.g.  `import tensorflow; print(tensorflow.__version__)`
+# for each package below, and paste the numbers in.
+#
+# Pinned versions are what make the results reproducible for reviewers.
+
+# --- Proposed model (TensorFlow/Keras) ---
+tensorflow==2.XX.X
+numpy>=2.0            # np.trapz replaced by np.trapezoid in NumPy 2.0
+
+# --- Pretrained baselines (PyTorch + timm) ---
+torch==2.XX.X
+timm==1.X.X
+
+# --- Data handling, metrics, plotting ---
+scikit-learn==1.XX.X
+pandas==2.XX.X
+matplotlib==3.XX.X
+opencv-python==4.XX.X.XX
+
+# --- Optional but commonly used ---
+# tqdm
+# pillow
