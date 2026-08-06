@@ -1,0 +1,15 @@
+variant,description,elapsed_seconds,epochs_completed,parameter_count,trainable_parameter_count,test_accuracy,weighted_precision,weighted_recall,weighted_f1
+without_stages_1_2_3,"Stages 1, 2, and 3 learnable blocks removed; only Stage 4 retained",3379.415251,114,158182,155430,0.8014505893019039,0.8215719280750428,0.8014505893019039,0.7880840247122607
+without_stages_1_3_4,"Stages 1, 3, and 4 learnable blocks removed; only Stage 2 retained",3937.157023,120,69030,67430,0.757026292,0.7904446491406619,0.757026292,0.7401199430484275
+without_stages_2_3_4,"Stages 2, 3, and 4 learnable blocks removed; only Stage 1 retained",1437.2537813669996,43,36742,35718,0.3109700815956482,0.2916706187693539,0.3109700815956482,0.2606189248066644
+without_stages_1_2_3_4,"All four learnable stages removed; stem, transitions, and head retained",1009.4616646959985,40,22374,21926,0.072529465,0.020928371645548373,0.072529465,0.026403782
+without_stages_1_2,Stages 1 and 2 learnable blocks removed; fixed downsampling retained,2295.212224,156,241030,236550,0.798730734,0.833967283,0.798730734,0.780161464
+without_stages_1_3,Stages 1 and 3 learnable blocks removed; fixed downsampling retained,2926.942066,198,202790,198886,0.848594742,0.874325998,0.848594742,0.838765718
+without_stages_1_4,Stages 1 and 4 learnable blocks removed; fixed downsampling retained,2917.107565,198,152390,149062,0.829555757,0.873359132,0.829555757,0.813347828
+without_stages_2_3,Stages 2 and 3 learnable blocks removed; fixed downsampling retained,2988.056363,173,172550,169222,0.800543971,0.846479622,0.800543971,0.782169913
+without_stages_2_4,Stages 2 and 4 learnable blocks removed; fixed downsampling retained,2951.653097,171,123686,120934,0.830462375,0.86873119,0.830462375,0.815573627
+without_stages_3_4,Stages 3 and 4 learnable blocks removed; fixed downsampling unchanged,1727.160645,96,83398,81222,0.740707162,0.768614687,0.740707162,0.730326058
+without_stage_1,"Stage 1 removed, including its two ERBs, HFB, and max-pool",6062.777271,172,284102,278470,0.853127833,0.865777054,0.853127833,0.847789088
+without_stage_2,"Stage 2 removed, including its two ERBs, HFB, and max-pool",5757.505013,221,255398,250342,0.889392566,0.907544109,0.889392566,0.886443478
+without_stage_3,"Stage 3 removed, including its two ERBs and HFB",3633.35855,172,217158,212678,0.852221215,0.880252827,0.852221215,0.846659855
+without_stage_4,"Stage 4 removed, including its two ERBs and HFB",3642.404382,172,166758,162854,0.75793291,0.77253037,0.75793291,0.729514659
