@@ -2,10 +2,10 @@
 
 Official dataset, code, and trained models for the paper:
 
-> **Toward Deployable Bangla Sign Language Recognition Through Expert-Validated Data and Lightweight Attention Learning**
+> **Toward Deployable Bangla Sign Language Recognition with Expert-Validated Data and a Lightweight Attention-Based Model**
 > Saad Ahmed, Md Khalid Syfullah
 > Department of Computer Science and Engineering, Bangladesh Army University of Science and Technology (BAUST)
-> *Submitted to Image and Vision Computing (Elsevier), 2026.*
+> *Preprint on arXiv (2026); submitted to Image and Vision Computing (Elsevier).*
 
 ## Cite this work
 
@@ -27,14 +27,14 @@ If you use the **model or code**, please cite the paper (update to the journal D
 
 ```bibtex
 @misc{ahmed2026deployablebanglasignlanguage,
-      title={Toward Deployable Bangla Sign Language Recognition with Expert-Validated Data and a Lightweight Attention-Based Model}, 
-      author={Saad Ahmed and Md Khalid Syfullaha},
-      year={2026},
-      eprint={2608.06252},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      doi={10.48550/arXiv.2608.06252},
-      url={https://arxiv.org/abs/2608.06252}, 
+  author        = {Ahmed, Saad and Syfullah, Md Khalid},
+  title         = {Toward Deployable Bangla Sign Language Recognition with Expert-Validated Data and a Lightweight Attention-Based Model},
+  year          = {2026},
+  eprint        = {2608.06252},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2608.06252},
+  url           = {https://arxiv.org/abs/2608.06252}
 }
 ```
 
@@ -49,13 +49,12 @@ This repository accompanies two contributions:
 
 | Resource | Location |
 | --- | --- |
-| 📄 Paper (preprint) | https://doi.org/10.48550/arXiv.2608.06252 |
-| 📄 Paper (preprint) | https://arxiv.org/abs/2608.06252 |
+| 📄 Paper (arXiv preprint) | https://arxiv.org/abs/2608.06252 |
 | 🗂️ Dataset — citable DOI (Mendeley Data) | https://doi.org/10.17632/tgvmb2jsdb.1 |
 | 🗂️ Dataset — browsable mirror (Kaggle) | https://www.kaggle.com/datasets/saadbaust/rsbdsl38-final |
 | 💻 Code, trained weights & outputs | https://github.com/saadbaust/rsbdsl38 (this repository) |
 
-> **Cite the Mendeley DOI** (`10.17632/tgvmb2jsdb.1`) for the dataset — it is permanent and citable. Kaggle is a convenience mirror only. Swap the preprint line for the Elsevier journal DOI once the paper is published.
+> **Cite the Mendeley DOI** (`10.17632/tgvmb2jsdb.1`) for the dataset — it is permanent and citable. Kaggle is a convenience mirror only. The arXiv preprint carries the DOI `10.48550/arXiv.2608.06252`; swap it for the Elsevier journal DOI once the paper is published.
 
 ## Ethics & data collection
 
@@ -72,9 +71,9 @@ root:
 ├── proposed-custom-model/         # Main model
 ├── efficiency/                    # MACs, latency, INT8 quantization, on-device benchmarks
 ├── grad-cam/                      # Grad-CAM
-├── signer-independent/            # Signer-independentbevaluation
+├── signer-independent/            # Signer-independent evaluation
 ├── sota-models/                   # Pretrained efficient baselines
-├── zero-shot-cross-dataset-eval/  # Zero-shot 
+├── zero-shot-cross-dataset-eval/  # Zero-shot
 ├── LICENSE                        # Code license (MIT)
 ├── requirements.txt               # Python dependencies
 └── README.md                      # This file
