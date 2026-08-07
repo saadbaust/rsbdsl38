@@ -33,6 +33,7 @@ If you use the **model or code**, please cite the paper (update to the journal D
       eprint={2608.06252},
       archivePrefix={arXiv},
       primaryClass={cs.CV},
+      doi={10.48550/arXiv.2608.06252},
       url={https://arxiv.org/abs/2608.06252}, 
 }
 ```
