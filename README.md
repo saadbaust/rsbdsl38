@@ -26,12 +26,14 @@ If you use **RSBdSL38** (the data), please cite the dataset:
 If you use the **model or code**, please cite the paper (update to the journal DOI on publication):
 
 ```bibtex
-@article{ahmed2026rsbdsl38,
-  author  = {Ahmed, Saad and Syfullah, Md Khalid},
-  title   = {Toward Deployable Bangla Sign Language Recognition Through
-             Expert-Validated Data and Lightweight Attention Learning},
-  year    = {2026},
-  note    = {Preprint. arXiv:XXXX.XXXXX}
+@misc{ahmed2026deployablebanglasignlanguage,
+      title={Toward Deployable Bangla Sign Language Recognition with Expert-Validated Data and a Lightweight Attention-Based Model}, 
+      author={Saad Ahmed and Md Khalid Syfullaha},
+      year={2026},
+      eprint={2608.06252},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2608.06252}, 
 }
 ```
 
