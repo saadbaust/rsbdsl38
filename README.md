@@ -49,6 +49,7 @@ This repository accompanies two contributions:
 | Resource | Location |
 | --- | --- |
 | 📄 Paper (preprint) | https://doi.org/10.48550/arXiv.2608.06252 |
+| 📄 Paper (preprint) | https://arxiv.org/abs/2608.06252 |
 | 🗂️ Dataset — citable DOI (Mendeley Data) | https://doi.org/10.17632/tgvmb2jsdb.1 |
 | 🗂️ Dataset — browsable mirror (Kaggle) | https://www.kaggle.com/datasets/saadbaust/rsbdsl38-final |
 | 💻 Code, trained weights & outputs | https://github.com/saadbaust/rsbdsl38 (this repository) |
