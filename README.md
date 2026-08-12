@@ -7,34 +7,19 @@ Official dataset, code, and trained models for the paper:
 > Department of Computer Science and Engineering, Bangladesh Army University of Science and Technology (BAUST)
 > *Preprint on arXiv (2026); submitted to Image and Vision Computing (Elsevier).*
 
-## Cite this work
+## Citation
 
-If you use **RSBdSL38** (the data), please cite the dataset:
-
-```bibtex
-@misc{ahmed2026rsbdsl38data,
-  author    = {Ahmed, Saad and Syfullah, Md Khalid},
-  title     = {{RSBdSL38-v1}},
-  year      = {2026},
-  publisher = {Mendeley Data},
-  version   = {V1},
-  doi       = {10.17632/tgvmb2jsdb.1},
-  url       = {https://doi.org/10.17632/tgvmb2jsdb.1}
-}
-```
-
-If you use the **model or code**, please cite the paper (update to the journal DOI on publication):
+If you use the **dataset**, the **model**, or the **code** from this repository, please cite our paper:
 
 ```bibtex
 @misc{ahmed2026deployablebanglasignlanguage,
-  author        = {Ahmed, Saad and Syfullah, Md Khalid},
-  title         = {Toward Deployable Bangla Sign Language Recognition with Expert-Validated Data and a Lightweight Attention-Based Model},
-  year          = {2026},
-  eprint        = {2608.06252},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  doi           = {10.48550/arXiv.2608.06252},
-  url           = {https://arxiv.org/abs/2608.06252}
+      title={Toward Deployable Bangla Sign Language Recognition with Expert-Validated Data and a Lightweight Attention-Based Model},
+      author={Saad Ahmed and Md Khalid Syfullah},
+      year={2026},
+      eprint={2608.06252},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2608.06252},
 }
 ```
 
@@ -50,19 +35,23 @@ This repository accompanies two contributions:
 | Resource | Location |
 | --- | --- |
 | 📄 Paper (arXiv preprint) | https://arxiv.org/abs/2608.06252 |
-| 🗂️ Dataset — citable DOI (Mendeley Data) | https://doi.org/10.17632/tgvmb2jsdb.1 |
+| 🗂️ Dataset (Mendeley Data) | https://doi.org/10.17632/tgvmb2jsdb.1 |
 | 🗂️ Dataset — browsable mirror (Kaggle) | https://www.kaggle.com/datasets/saadbaust/rsbdsl38-final |
 | 💻 Code, trained weights & outputs | https://github.com/saadbaust/rsbdsl38 (this repository) |
 
-> **Cite the Mendeley DOI** (`10.17632/tgvmb2jsdb.1`) for the dataset — it is permanent and citable. Kaggle is a convenience mirror only. The arXiv preprint carries the DOI `10.48550/arXiv.2608.06252`; swap it for the Elsevier journal DOI once the paper is published.
+## Headline results
 
-## Ethics & data collection
+| Metric | Value |
+| --- | --- |
+| Test accuracy (seed 42) | 96.37% |
+| Test accuracy (5-seed mean) | 95.72% ± 0.54% |
+| Parameters | 298,470 (1.14 MB FP32) |
+| INT8 model size | 0.48 MB |
+| On-device latency (Snapdragon 7+ Gen 3) | 3.98 ms (~250 FPS) |
+| Compute | 132.7 M MACs |
 
-RSBdSL38 was collected from 36 participants: deaf and hard-of-hearing pupils (aged 8–15) recruited at three special-needs schools, and adult volunteers (aged 20–28). **Informed consent was obtained from every participant or their guardian.** Class labels were validated in full by a senior Bangla Sign Language teacher who instructs deaf and hard-of-hearing students.
-
-Signed consent forms, participation certificates, and the expert's signed validation statement contain the names and signatures of minors, guardians, and the validating expert. **These are not included in this public repository.** They are retained by the authors and are available to the journal editor on confidential request. Please do not request identifiable participant documentation through public channels.
-
-Use of RSBdSL38 is restricted to non-commercial research (see [License](#license)). Redistribution must preserve this notice and the attribution requirement.
+**Cross-dataset (retrained, no architectural change):** KU-BdSL 98.33% · BdSL47 97.81% · Shongket 95.15% · BdSL-38 94.57% · BAUST Lipi 93.56% · BdSL36 92.95% · merged 4-dataset corpus 97.04%.
+**Zero-shot transfer to BdSL-38 (no fine-tuning):** 76.25%.
 
 ## Repository structure
 
@@ -89,19 +78,11 @@ Each experiment folder contains its own code (notebook/scripts) and the run outp
 
 The reference run uses **seed 42**; the five-seed sweep uses seeds **42–46**.
 
-## Headline results
+## Ethics & data collection
 
-| Metric | Value |
-| --- | --- |
-| Test accuracy (seed 42) | 96.37% |
-| Test accuracy (5-seed mean) | 95.72% ± 0.54% |
-| Parameters | 298,470 (1.14 MB FP32) |
-| INT8 model size | 0.48 MB |
-| On-device latency (Snapdragon 7+ Gen 3) | 3.98 ms (~250 FPS) |
-| Compute | 132.7 M MACs |
+RSBdSL38 was collected from 36 participants: deaf and hard-of-hearing pupils (aged 8–15) recruited at three special-needs schools, and adult volunteers (aged 20–28). **Informed consent was obtained from every participant or their guardian.** Class labels were validated in full by a senior Bangla Sign Language teacher who instructs deaf and hard-of-hearing students.
 
-**Cross-dataset (retrained, no architectural change):** KU-BdSL 98.33% · BdSL47 97.81% · Shongket 95.15% · BdSL-38 94.57% · BAUST Lipi 93.56% · BdSL36 92.95% · merged 4-dataset corpus 97.04%.
-**Zero-shot transfer to BdSL-38 (no fine-tuning):** 76.25%.
+Signed consent forms, participation certificates, and the expert's signed validation statement contain the names and signatures of minors, guardians, and the validating expert. **These are not included in this public repository.** They are retained by the authors and are available to the journal editor on confidential request. Please do not request identifiable participant documentation through public channels.
 
 ## License
 
